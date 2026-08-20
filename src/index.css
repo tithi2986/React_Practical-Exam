@@ -1,0 +1,120 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f2937;
+  background: #f6f7f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --surface: #ffffff;
+  --page: #f6f7f9;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--page) !important;
+  color: var(--text) !important;
+}
+
+a { color: inherit; }
+
+.App { background: var(--page); }
+
+main { min-height: calc(100vh - 72px); }
+
+.container { max-width: 1160px !important; }
+
+.app-navbar {
+  background: #fff !important;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.brand-mark {
+  color: #111827 !important;
+  font-size: 1.35rem !important;
+  letter-spacing: -0.03em;
+}
+
+.brand-mark span { color: var(--primary); }
+
+.app-navbar .nav-link {
+  color: #4b5563 !important;
+  font-weight: 500;
+  padding-left: .75rem !important;
+  padding-right: .75rem !important;
+}
+
+.app-navbar .nav-link:hover { color: var(--primary) !important; }
+
+.page-header { margin-bottom: 1.5rem; }
+.page-title { font-size: clamp(1.65rem, 3vw, 2.15rem); font-weight: 700; margin: 0; color: #111827; }
+.page-subtitle { color: var(--muted); margin: .4rem 0 0; }
+
+.movie-card,
+.simple-card {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05) !important;
+  overflow: hidden;
+}
+
+.movie-card { transition: transform .2s ease, box-shadow .2s ease; }
+.movie-card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08) !important; }
+.movie-card .card-img-top { aspect-ratio: 2 / 3; object-fit: cover; background: #e5e7eb; }
+.movie-title { color: #111827; font-size: 1rem; line-height: 1.35; }
+.movie-meta { color: var(--muted); }
+
+.btn-primary {
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+.btn-primary:hover { background: var(--primary-dark) !important; border-color: var(--primary-dark) !important; }
+
+.btn-outline-primary {
+  color: var(--primary) !important;
+  border-color: #bfdbfe !important;
+}
+.btn-outline-primary:hover { background: #eff6ff !important; color: var(--primary-dark) !important; border-color: #93c5fd !important; }
+
+.form-label { color: #374151; font-weight: 600; font-size: .9rem; }
+.form-control {
+  background: #fff !important;
+  color: #111827 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 9px !important;
+  padding: .72rem .85rem !important;
+}
+.form-control::placeholder { color: #9ca3af !important; }
+.form-control:focus { border-color: #93c5fd !important; box-shadow: 0 0 0 3px rgba(37, 99, 235, .10) !important; }
+
+.search-wrap { max-width: 680px; }
+.empty-state { background: #fff; border: 1px dashed #d1d5db; border-radius: 12px; padding: 2rem; text-align: center; color: var(--muted); }
+
+.details-poster { width: 100%; border-radius: 12px; border: 1px solid var(--border); }
+.details-tagline { color: var(--muted); font-style: italic; }
+.details-box { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+.details-label { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
+.genre-badge { background: #eff6ff !important; color: #1d4ed8 !important; border: 1px solid #bfdbfe; font-weight: 500; }
+.cast-avatar { width: 64px; height: 64px; object-fit: cover; border: 1px solid var(--border); }
+
+.profile-hero { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+
+.auth-card { width: 100%; max-width: 420px; }
+
+@media (max-width: 991.98px) {
+  .app-navbar .navbar-collapse { padding-top: .75rem; }
+  .app-navbar .navbar-nav { margin: 0 !important; }
+  .app-navbar .nav-link { padding-left: 0 !important; }
+  .nav-user { margin: .5rem 0 !important; display: block; }
+}
